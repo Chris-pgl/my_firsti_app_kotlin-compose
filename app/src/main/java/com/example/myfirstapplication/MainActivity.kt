@@ -152,7 +152,7 @@ fun Portfolio(data: List<String>) {
                    CreateImageProfile(modifier = Modifier.size(80.dp))
                     Column(modifier = Modifier.padding(7.dp).align(alignment = Alignment.CenterVertically)) {
                         Text(text = item, fontWeight = FontWeight.Bold)
-                        Text(text = "my personal progects on GitHub", fontWeight = FontWeight.Normal)
+                        Text(text = "my personal projects on GitHub", fontWeight = FontWeight.Normal)
                     }
 
 
